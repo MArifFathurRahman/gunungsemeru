@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - Gunung Semeru</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #e6f0ff;
+      }
+      td {
+        vertical-align: top;
+      }
+      .header {
+        background-color: #1e90ff;
+        text-align: center;
+        color: white;
+        padding: 20px;
+        font-size: 26px;
+        font-weight: bold;
+      }
+      .menu {
+        background-color: #b0d4ff;
+        width: 200px;
+        padding: 10px;
+      }
+      .menu a {
+        display: block;
+        text-decoration: none;
+        color: #003366;
+        margin: 8px 0;
+        font-weight: bold;
+      }
+      .menu a:hover {
+        background-color: #1e90ff;
+        color: white;
+        padding-left: 5px;
+      }
+      .content {
+        background-color: white;
+        padding: 20px;
+        color: #003366;
+      }
+      .footer {
+        background-color: #1e90ff;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+      }
+      input,
+      textarea {
+        width: 90%;
+        padding: 8px;
+        margin: 5px 0;
+        border: 1px solid #1e90ff;
+        border-radius: 5px;
+      }
+      button {
+        background-color: #1e90ff;
+        color: white;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #003366;
+      }
+    </style>
+  </head>
+  <body>
+    <table
+      border="2"
+      cellpadding="10"
+      cellspacing="5"
+      align="center"
+      width="80%"
+    >
+      <tr>
+        <td colspan="2" class="header">Kontak Wisata Gunung Semeru</td>
+      </tr>
+      <tr>
+        <td class="menu">
+          <a href="index.html">🏠 Home</a>
+          <a href="lokasi.html">📍 Lokasi</a>
+          <a href="galeri.html">📷 Galeri</a>
+          <a href="kontak.html">☎ Kontak</a>
+        </td>
+        <td class="content">
+          <h2>Hubungi Kami</h2>
+          <form>
+            <label>Nama:</label><br />
+            <input type="text" name="nama" /><br />
+            <label>Email:</label><br />
+            <input type="email" name="email" /><br />
+            <label>Pesan:</label><br />
+            <textarea rows="5" name="pesan"></textarea><br />
+            <button type="submit">Kirim</button>
+          </form>
+          <p>Atau hubungi kami di:</p>
+          <ul>
+            <li>Email: semeru.travel@gmail.com</li>
+            <li>Instagram: @wisata_semeru</li>
+            <li>Telepon: 0812-3456-7890</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="footer">&copy; 2025 Wisata Gunung Semeru</td>
+      </tr>
+    </table>
+  </body>
+</html>

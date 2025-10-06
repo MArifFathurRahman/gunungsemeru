@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wisata Gunung Semeru</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #e6f0ff;
+      }
+      h1,
+      h2 {
+        color: #003366;
+        margin: 0;
+      }
+      td {
+        vertical-align: top;
+      }
+      .header {
+        background-color: #1e90ff;
+        text-align: center;
+        padding: 20px;
+        color: white;
+        font-size: 26px;
+        font-weight: bold;
+      }
+      .menu {
+        background-color: #b0d4ff;
+        width: 200px;
+        padding: 10px;
+        text-align: center;
+      }
+
+      /* Tombol utama menu */
+      .menu button {
+        background-color: #1e90ff;
+        color: white;
+        padding: 10px;
+        width: 100%;
+        border: none;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      .menu button:hover {
+        background-color: #003366;
+      }
+
+      /* Dropdown menu */
+      .dropdown {
+        display: none;
+        margin-top: 10px;
+        background-color: white;
+        border: 2px solid #1e90ff;
+        border-radius: 5px;
+      }
+
+      .dropdown a {
+        display: block;
+        padding: 8px;
+        text-decoration: none;
+        color: #003366;
+        font-weight: bold;
+      }
+
+      .dropdown a:hover {
+        background-color: #1e90ff;
+        color: white;
+      }
+
+      .content {
+        background-color: #ffffff;
+        padding: 20px;
+        color: #003366;
+      }
+
+      .footer {
+        background-color: #1e90ff;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+      }
+
+      img {
+        border-radius: 10px;
+        box-shadow: 0 0 8px #1e90ff;
+      }
+    </style>
+  </head>
+  <body>
+    <table
+      border="2"
+      cellpadding="10"
+      cellspacing="5"
+      align="center"
+      width="80%"
+    >
+      <!-- HEADER -->
+      <tr>
+        <td colspan="2" class="header">Eksplorasi Keindahan Gunung Semeru</td>
+      </tr>
+
+      <!-- MENU DAN KONTEN -->
+      <tr>
+        <!-- MENU -->
+        <td class="menu">
+          <button onclick="toggleMenu()">☰ Menu</button>
+          <div id="dropdownMenu" class="dropdown">
+            <a href="index.html">🏠 Home</a>
+            <a href="lokasi.html">📍 Lokasi</a>
+            <a href="galeri.html">📷 Galeri</a>
+            <a href="kontak.html">☎ Kontak</a>
+            <a href="tentang.html">ℹ Tentang</a>
+          </div>
+        </td>
+
+        <!-- KONTEN -->
+        <td class="content">
+          <h2>Gunung Semeru, Atap Pulau Jawa</h2>
+          <p>
+            Gunung Semeru adalah gunung tertinggi di Pulau Jawa dengan
+            ketinggian mencapai 3.676 meter di atas permukaan laut. Terletak di
+            Kabupaten Lumajang dan Malang, Jawa Timur, Semeru menjadi destinasi
+            favorit bagi para pendaki dan pecinta alam dari seluruh Indonesia.
+          </p>
+          <img src="semeru.jpg" width="450" alt="Gunung Semeru" />
+          <img src="ranukumbolo.jpg" width="450" alt="Ranu Kumbolo" />
+          <p>
+            Selain keindahan alamnya, Gunung Semeru juga terkenal dengan Danau
+            Ranu Kumbolo yang menawan. Pemandangan matahari terbit di sini
+            sangat mempesona, menciptakan refleksi cahaya di permukaan air dan
+            memberikan ketenangan bagi siapa pun yang menyaksikannya.
+          </p>
+          <p>
+            Gunung ini juga memiliki nilai spiritual tinggi bagi masyarakat
+            setempat, serta menjadi bagian penting dari Taman Nasional Bromo
+            Tengger Semeru. Bagi kamu pencinta petualangan, Semeru adalah surga
+            yang wajib dikunjungi!
+          </p>
+        </td>
+      </tr>
+
+      <!-- FOOTER -->
+      <tr>
+        <td colspan="2" class="footer">
+          &copy; 2025 Wisata Indonesia | Gunung Semeru | Dibuat oleh M. Arif
+          Fathur Rahman
+        </td>
+      </tr>
+    </table>
+
+    <!-- SCRIPT DROPDOWN -->
+    <script>
+      function toggleMenu() {
+        var menu = document.getElementById("dropdownMenu");
+        if (menu.style.display === "block") {
+          menu.style.display = "none";
+        } else {
+          menu.style.display = "block";
+        }
+      }
+    </script>
+  </body>
+</html>

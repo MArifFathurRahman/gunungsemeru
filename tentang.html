@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang - Gunung Semeru</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #e6f0ff;
+      }
+      td {
+        vertical-align: top;
+      }
+      .header {
+        background-color: #1e90ff;
+        text-align: center;
+        color: white;
+        padding: 20px;
+        font-size: 26px;
+        font-weight: bold;
+      }
+      .menu {
+        background-color: #b0d4ff;
+        width: 200px;
+        padding: 10px;
+        text-align: center;
+      }
+      .menu button {
+        background-color: #1e90ff;
+        color: white;
+        padding: 10px;
+        width: 100%;
+        border: none;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+      .menu button:hover {
+        background-color: #003366;
+      }
+      .dropdown {
+        display: none;
+        margin-top: 10px;
+        background-color: white;
+        border: 2px solid #1e90ff;
+        border-radius: 5px;
+      }
+      .dropdown a {
+        display: block;
+        padding: 8px;
+        text-decoration: none;
+        color: #003366;
+        font-weight: bold;
+      }
+      .dropdown a:hover {
+        background-color: #1e90ff;
+        color: white;
+      }
+      .content {
+        background-color: #ffffff;
+        padding: 20px;
+        color: #003366;
+      }
+      .footer {
+        background-color: #1e90ff;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <table
+      border="2"
+      cellpadding="10"
+      cellspacing="5"
+      align="center"
+      width="80%"
+    >
+      <tr>
+        <td colspan="2" class="header">Tentang Wisata Gunung Semeru</td>
+      </tr>
+
+      <tr>
+        <td class="menu">
+          <button onclick="toggleMenu()">☰ Menu</button>
+          <div id="dropdownMenu" class="dropdown">
+            <a href="index.html">🏠 Home</a>
+            <a href="lokasi.html">📍 Lokasi</a>
+            <a href="galeri.html">📷 Galeri</a>
+            <a href="kontak.html">☎ Kontak</a>
+            <a href="tentang.html">ℹ Tentang</a>
+          </div>
+        </td>
+
+        <td class="content">
+          <h2>Tentang Gunung Semeru</h2>
+          <p>
+            Gunung Semeru atau Mahameru adalah gunung tertinggi di Pulau Jawa
+            yang terletak di Jawa Timur dengan ketinggian 3.676 mdpl.
+          </p>
+          <p>
+            Website ini dibuat untuk memperkenalkan keindahan Gunung Semeru dan
+            memberikan informasi kepada wisatawan yang ingin berkunjung.
+          </p>
+          <p>
+            Dibuat oleh <b>M. Arif Fathur Rahman</b> sebagai proyek tugas mata
+            kuliah Desain Web menggunakan HTML dan CSS.
+          </p>
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2" class="footer">
+          &copy; 2025 Wisata Gunung Semeru | Tentang
+        </td>
+      </tr>
+    </table>
+    <script>
+      function toggleMenu() {
+        var menu = document.getElementById("dropdownMenu");
+        menu.style.display = menu.style.display === "block" ? "none" : "block";
+      }
+    </script>
+  </body>
+</html>
